@@ -89,7 +89,7 @@ git clone https://github.com/yourrepo/deep-security-auditor.git
 cd deep-security-auditor
 
 # Run the application
-python security_auditor.py
+python vul_detector.py
 ```
 
 ---
@@ -99,7 +99,7 @@ python security_auditor.py
 ### Starting the Application
 
 ```bash
-python security_auditor.py
+python vul_detector.py
 ```
 
 ### Basic Scan
